@@ -1,0 +1,29 @@
+@keyframes move-twink-back {
+    from {background-position: 0 0;}
+    to {background-position: -10000px 5000px;}
+}
+
+@keyframes move-clouds-back {
+    from {background-position: 0 0;}
+    to {background-position: 10000px 0;}
+}
+
+:root {
+  --primary-bg: #000;
+  --text-color: #EAEAEA;
+  --primary-color: #8E44AD; /* Deep purple */
+  --accent-color: #3498DB; /* Bright blue */
+  --glow-color: rgba(52, 152, 219, 0.7);
+  --border-radius: 12px;
+  --ui-bg: rgba(22, 18, 40, 0.85); /* Dark, semi-transparent purple */
+}
+
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden; /* Hide scrollbars from background animation */
+}
