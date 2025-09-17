@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import './App.css';
-import Header from './components/Header.jsx';
-import Controls from './components/Controls.jsx';
-import Reader from './components/Reader.jsx';
+import Header from './components/header.jsx';
+import Controls from './components/controls.jsx';
+import Reader from './components/reader.jsx';
 import Game from './components/game.jsx';
 
 function App() {
