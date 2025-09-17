@@ -3,7 +3,7 @@ import './App.css';
 import Header from './components/Header.jsx';
 import Controls from './components/Controls.jsx';
 import Reader from './components/Reader.jsx';
-import Game from './components/Game.jsx';
+import Game from './components/game.jsx';
 
 function App() {
   const [text, setText] = useState(
